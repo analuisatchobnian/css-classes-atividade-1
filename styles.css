@@ -1,0 +1,29 @@
+/* Siga as orientações no arquivo README para concluir o exercício */
+
+.container {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    background-color: lightgreen
+}
+.cabecalho {
+    background-color: #ffffff;
+    padding: 5px;
+    text-align: center
+}
+.titulo {
+   color: #f71f7d;
+   font-weight:32px;
+}
+.sub {
+    color: black;
+}
+.conteudo {
+    background-color: #ff7cb5;
+    color: #ffffff;
+}
+.sptech {
+    color: white;
+}
+.roxo {
+    color: purple;
+}
